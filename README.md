@@ -116,7 +116,7 @@ Its responsibilities include:
 - Managing the voting interface
 - Providing a clean and responsive user experience
 
-![Voting interface](docs/screenshots/vote_results.png)
+![Voting interface](docs/screenshots/Vote_results.png)
 ---
 
 ## Backend
@@ -149,7 +149,7 @@ Handles general arena functionality by exposing data to the frontend, including:
 - Vote statistics
 - Available models
 
-![Leaderboard](docs/screenshots/leaderboard.png)
+![Leaderboard](docs/screenshots/Leaderboard.png)
 
 #### Image Controller
 
