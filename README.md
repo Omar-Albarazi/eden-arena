@@ -253,6 +253,8 @@ Project contributors can be found here:
 
 https://github.com/Omar-Albarazi/eden-arena/graphs/contributors
 
+Special thanks to @Fadwa74 for handling the frontend development of Eden Arena.
+
 ---
 
 # License
