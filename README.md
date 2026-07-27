@@ -4,6 +4,8 @@
 
 **Eden Arena** is an AI model battle platform that pits leading AI models against one another to produce an unbiased, community-driven ranking system. Users compare anonymous model outputs, vote for the better response, and help build a more representative leaderboard.
 
+![Eden Arena interface](docs/screenshots/Arena.png)
+
 This repository includes:
 
 - An introduction to how Eden Arena works
@@ -114,6 +116,7 @@ Its responsibilities include:
 - Managing the voting interface
 - Providing a clean and responsive user experience
 
+![Voting interface](docs/screenshots/vote_results.png)
 ---
 
 ## Backend
@@ -145,6 +148,8 @@ Handles general arena functionality by exposing data to the frontend, including:
 - Battle history
 - Vote statistics
 - Available models
+
+![Leaderboard](docs/screenshots/leaderboard.png)
 
 #### Image Controller
 
